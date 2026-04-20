@@ -1,0 +1,18 @@
+.tmp/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Rails
+log/
+tmp/
+storage/
+vendor/bundle/
+config/master.key
+config/credentials/*.key
+
+# Node
+client/node_modules/
+client/dist/
